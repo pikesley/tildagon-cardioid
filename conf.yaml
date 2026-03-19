@@ -1,0 +1,9 @@
+spots:
+  range: [10, 20]
+
+angle:
+  change-range: [1, 7]
+
+factor:
+  range: [0.1, 2]
+  change-range: [0.01, 0.5]

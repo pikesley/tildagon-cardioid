@@ -1,3 +1,3 @@
-# Skellington
+# Cardioid
 
-* run `python scripts/replace_skellington.py`
+* run `python scripts/replace_cardioid.py`

@@ -1,5 +1,5 @@
 {
-    "name": "Skellington",
-    "path": "apps.skellington.app",
-    "callable": "Skellington"
+    "name": "Cardioid",
+    "path": "apps.cardioid.app",
+    "callable": "Cardioid"
   }
