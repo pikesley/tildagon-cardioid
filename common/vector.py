@@ -28,14 +28,14 @@ class Vector:
         """Dot.product."""
         return self.x * other.x + self.y * other.y + self.z * other.z
 
-    def __getitem__(self, key):
+    def __getitem__(self, key):  # noqa: RET503
         """`v["x"]`."""
         if key == "x":
             return self.x
         if key == "y":
             return self.y
 
-        if key == "z":  # noqa: RET503
+        if key == "z":
             return self.z
 
     def __setitem__(self, key, value):
